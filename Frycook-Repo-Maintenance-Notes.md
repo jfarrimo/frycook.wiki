@@ -2,6 +2,9 @@ to update the docs:
 * update the README.md file to add the latest version
 * update docs/source/conf.py with the correct version number
 * build the docs
+  * change to `frycook/docs`  
+  * activate the virtualenv  
+  * run: `./makeit.sh`  
 * in a different directory, clone frycook from github, then check out the gh-pages branch
 * make a new directory for the new version under "en"
 * copy the frycook/docs/build/* files into the new version dir
