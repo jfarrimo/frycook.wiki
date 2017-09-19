@@ -24,8 +24,6 @@
 * change to `frycook/src` directory  
 * run: `python setup.py sdist upload`  
 * add link for docs for new version in `frycook/README.md`  
-* check in and push the changes  
-* create a release in github for this checkin  
 
 ## finally, commit all changes:
 
