@@ -1,6 +1,6 @@
 # updating frycook for new version:
 
-## to update the docs:
+## first, update the docs:
 
 * update the `README.md` file to add the latest version
 * update `docs/source/conf.py` with the correct version number
@@ -16,7 +16,7 @@
 * copy the `frycook/README.md` file into the root dir
 * commit these changes to the `gh-pages` branch & push them
 
-## to publish to pypi:
+## second, publish to pypi:
 
 * update version in `frycook/src/setup.py`  
 * update version in `frycook/src/frycook/__init__.py`  
@@ -27,7 +27,7 @@
 * check in and push the changes  
 * create a release in github for this checkin  
 
-## to commit all changes:
+## finally, commit all changes:
 
 * commit and push changes to frycook master branch
 * add a release in github to signify this release
