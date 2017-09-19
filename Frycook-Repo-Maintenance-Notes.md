@@ -18,11 +18,11 @@ updating frycook for new version:
 publish to pypi:
 
 [ ] update version in `frycook/src/setup.py`  
-[ ] update version in `frycook/src/frycook/__init__.py'  
-[ ] update version in `frycook/docs/source/conf.py'  
-[ ] change to `frycook/src' directory  
-[ ] run: `python setup.py sdist upload'  
-[ ] add link for docs for new version in `frycook/README.md'  
+[ ] update version in `frycook/src/frycook/__init__.py`  
+[ ] update version in `frycook/docs/source/conf.py`  
+[ ] change to `frycook/src` directory  
+[ ] run: `python setup.py sdist upload`  
+[ ] add link for docs for new version in `frycook/README.md`  
 [ ] check in and push the changes  
 [ ] create a release in github for this checkin  
 
