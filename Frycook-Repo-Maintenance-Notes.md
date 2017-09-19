@@ -22,23 +22,23 @@ updating frycook for new version:
 
 publish to pypi:
 
-[ ] update version in frycook/src/setup.py
-[ ] update version in frycook/src/frycook/__init__.py
-[ ] update version in frycook/docs/source/conf.py
-[ ] change to frycook/src directory
-[ ] run: python setup.py sdist upload
-[ ] add link for docs for new version in frycook/README.md
-[ ] check in and push the changes
-[ ] create a release in github for this checkin
+[ ] update version in frycook/src/setup.py  
+[ ] update version in frycook/src/frycook/__init__.py  
+[ ] update version in frycook/docs/source/conf.py  
+[ ] change to frycook/src directory  
+[ ] run: python setup.py sdist upload  
+[ ] add link for docs for new version in frycook/README.md  
+[ ] check in and push the changes  
+[ ] create a release in github for this checkin  
 
 updating docs:
 
-[ ] change to frycook/docs
-[ ] activate the virtualenv
-[ ] run: makeit.sh
-[ ] checkout gh-pages branch in another dir
-[ ] create new directory for version in frycook/en/
-[ ] clear out latest directory: frycook/en/latest
-[ ] copy latest docs to both directories
-[ ] check all this in
-[ ] push to github
+[ ] change to frycook/docs  
+[ ] activate the virtualenv  
+[ ] run: makeit.sh  
+[ ] checkout gh-pages branch in another dir  
+[ ] create new directory for version in frycook/en/  
+[ ] clear out latest directory: frycook/en/latest  
+[ ] copy latest docs to both directories  
+[ ] check all this in  
+[ ] push to github  
